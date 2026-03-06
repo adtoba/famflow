@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "153111244177",
+    "project_id": "famflow-7eb3f",
+    "storage_bucket": "famflow-7eb3f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:153111244177:android:13673342843e997949be30",
+        "android_client_info": {
+          "package_name": "com.example.famflow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDoYxDsAFe6qjco2LlT5DXkTWWCWPSw-aY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
