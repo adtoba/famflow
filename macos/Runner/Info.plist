@@ -28,5 +28,9 @@
 	<string>MainMenu</string>
 	<key>NSPrincipalClass</key>
 	<string>NSApplication</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Choose a photo for your child profile.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Take a photo for your child profile.</string>
 </dict>
 </plist>
